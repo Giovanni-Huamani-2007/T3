@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\foto1\\OneDrive\\Escritorio\\VISUAL ESTUDIO\\SEMANA_12\\PRACTICA_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC32F4E9-F026-4D26-BBB7-C2A619A8E9B1}|PRACTICA_2\\PRACTICA_2.csproj|c:\\users\\foto1\\onedrive\\escritorio\\visual estudio\\semana_12\\practica_2\\practica_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC32F4E9-F026-4D26-BBB7-C2A619A8E9B1}|PRACTICA_2\\PRACTICA_2.csproj|solutionrelative:practica_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\foto1\\OneDrive\\Escritorio\\VISUAL ESTUDIO\\SEMANA_12\\PRACTICA_2\\PRACTICA_2\\Program.cs",
+              "RelativeDocumentMoniker": "PRACTICA_2\\Program.cs",
+              "ToolTip": "C:\\Users\\foto1\\OneDrive\\Escritorio\\VISUAL ESTUDIO\\SEMANA_12\\PRACTICA_2\\PRACTICA_2\\Program.cs",
+              "RelativeToolTip": "PRACTICA_2\\Program.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAcwI4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T11:40:40.469Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
